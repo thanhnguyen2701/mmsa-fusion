@@ -1,0 +1,10 @@
+# Chuan hoa line-ending: text tu dong, giu LF trong repo
+* text=auto eol=lf
+
+# File nhi phan
+*.png binary
+*.jpg binary
+*.npz binary
+*.pt binary
+*.pkl binary
+*.ipynb binary

@@ -1,0 +1,70 @@
+{
+  "metric": "macro_f1 (%)",
+  "best_unimodal": {
+    "model": "image_only",
+    "macro_f1": 55.63
+  },
+  "additive_reference": {
+    "model": "additive_fusion",
+    "macro_f1": 57.73
+  },
+  "multimodal_gain_additive_over_unimodal": 2.1,
+  "note": "synergy kèm CI95 paired-bootstrap; significant=False nghĩa là CI chứa 0 (không phát hiện synergy khác 0 có ý nghĩa).",
+  "interaction_models": [
+    {
+      "model": "early_fusion",
+      "macro_f1": 57.36,
+      "synergy_gain_vs_additive": -0.37,
+      "synergy_ci95": [
+        -5.17,
+        2.68
+      ],
+      "p_value": 0.513,
+      "significant": false
+    },
+    {
+      "model": "gated_fusion",
+      "macro_f1": 57.86,
+      "synergy_gain_vs_additive": 0.13,
+      "synergy_ci95": [
+        -4.07,
+        2.49
+      ],
+      "p_value": 0.615,
+      "significant": false
+    },
+    {
+      "model": "tensor_fusion",
+      "macro_f1": 46.9,
+      "synergy_gain_vs_additive": -10.83,
+      "synergy_ci95": [
+        -16.94,
+        -6.16
+      ],
+      "p_value": 0.0,
+      "significant": true
+    },
+    {
+      "model": "lowrank_fusion",
+      "macro_f1": 56.98,
+      "synergy_gain_vs_additive": -0.75,
+      "synergy_ci95": [
+        -8.2,
+        1.34
+      ],
+      "p_value": 0.171,
+      "significant": false
+    },
+    {
+      "model": "crossattn_fusion",
+      "macro_f1": 54.33,
+      "synergy_gain_vs_additive": -3.4,
+      "synergy_ci95": [
+        -10.97,
+        -2.36
+      ],
+      "p_value": 0.002,
+      "significant": true
+    }
+  ]
+}

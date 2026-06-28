@@ -1,0 +1,29 @@
+# ===== Du lieu & artifact nang (tu sinh lai bang script) =====
+data/
+features/
+
+# Model/scaler/log/OOF trong results (tu sinh lai khi chay pipeline)
+results/demo_model.pt
+results/scalers.pkl
+results/pipeline.log
+results/oof_predictions.npz
+# Model finetune tai ve tu Kaggle (lon ~580MB)
+results/mmsa_clip_finetuned.pt
+results/mmsa_clip_binary.pt
+
+# ===== Bao cao & slide (KHONG up len git theo yeu cau) =====
+report/
+
+# ===== Office / OS tam =====
+~$*
+.DS_Store
+Thumbs.db
+
+# ===== Python =====
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ===== HuggingFace cache =====
+.cache/

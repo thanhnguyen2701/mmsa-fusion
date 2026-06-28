@@ -1,0 +1,353 @@
+{
+  "n_samples": 487,
+  "n_bootstrap": 5000,
+  "ci": "95%",
+  "macro_f1_ci": {
+    "text_only": {
+      "point": 52.75,
+      "ci_low": 47.46,
+      "ci_high": 57.9
+    },
+    "image_only": {
+      "point": 57.45,
+      "ci_low": 52.31,
+      "ci_high": 62.69
+    },
+    "early_fusion": {
+      "point": 58.76,
+      "ci_low": 53.26,
+      "ci_high": 64.09
+    },
+    "additive_fusion": {
+      "point": 60.06,
+      "ci_low": 54.48,
+      "ci_high": 65.55
+    },
+    "late_fusion": {
+      "point": 60.51,
+      "ci_low": 54.94,
+      "ci_high": 65.8
+    },
+    "gated_fusion": {
+      "point": 59.24,
+      "ci_low": 53.67,
+      "ci_high": 64.78
+    },
+    "tensor_fusion": {
+      "point": 48.59,
+      "ci_low": 43.53,
+      "ci_high": 53.58
+    },
+    "lowrank_fusion": {
+      "point": 56.63,
+      "ci_low": 50.95,
+      "ci_high": 62.02
+    },
+    "crossattn_fusion": {
+      "point": 53.37,
+      "ci_low": 48.34,
+      "ci_high": 58.53
+    }
+  },
+  "accuracy_ci": {
+    "text_only": {
+      "point": 62.63,
+      "ci_low": 58.32,
+      "ci_high": 66.74
+    },
+    "image_only": {
+      "point": 64.48,
+      "ci_low": 60.37,
+      "ci_high": 68.99
+    },
+    "early_fusion": {
+      "point": 67.76,
+      "ci_low": 63.66,
+      "ci_high": 71.87
+    },
+    "additive_fusion": {
+      "point": 71.25,
+      "ci_low": 67.15,
+      "ci_high": 75.36
+    },
+    "late_fusion": {
+      "point": 68.99,
+      "ci_low": 64.89,
+      "ci_high": 73.1
+    },
+    "gated_fusion": {
+      "point": 69.4,
+      "ci_low": 65.3,
+      "ci_high": 73.72
+    },
+    "tensor_fusion": {
+      "point": 56.88,
+      "ci_low": 52.57,
+      "ci_high": 61.2
+    },
+    "lowrank_fusion": {
+      "point": 65.3,
+      "ci_low": 60.99,
+      "ci_high": 69.61
+    },
+    "crossattn_fusion": {
+      "point": 62.83,
+      "ci_low": 58.52,
+      "ci_high": 67.15
+    }
+  },
+  "pairwise_macro_f1": {
+    "text_only__vs__image_only": {
+      "diff": -4.7,
+      "ci_low": -10.72,
+      "ci_high": 0.94,
+      "p_value": 0.0944,
+      "significant": false
+    },
+    "text_only__vs__early_fusion": {
+      "diff": -6.01,
+      "ci_low": -10.6,
+      "ci_high": -1.59,
+      "p_value": 0.0072,
+      "significant": true
+    },
+    "text_only__vs__additive_fusion": {
+      "diff": -7.31,
+      "ci_low": -12.02,
+      "ci_high": -2.82,
+      "p_value": 0.0012,
+      "significant": true
+    },
+    "text_only__vs__late_fusion": {
+      "diff": -7.76,
+      "ci_low": -12.46,
+      "ci_high": -3.25,
+      "p_value": 0.0012,
+      "significant": true
+    },
+    "text_only__vs__gated_fusion": {
+      "diff": -6.49,
+      "ci_low": -10.86,
+      "ci_high": -2.33,
+      "p_value": 0.0016,
+      "significant": true
+    },
+    "text_only__vs__tensor_fusion": {
+      "diff": 4.17,
+      "ci_low": -1.36,
+      "ci_high": 9.47,
+      "p_value": 0.1392,
+      "significant": false
+    },
+    "text_only__vs__lowrank_fusion": {
+      "diff": -3.88,
+      "ci_low": -9.48,
+      "ci_high": 1.51,
+      "p_value": 0.1544,
+      "significant": false
+    },
+    "text_only__vs__crossattn_fusion": {
+      "diff": -0.62,
+      "ci_low": -5.87,
+      "ci_high": 4.26,
+      "p_value": 0.7868,
+      "significant": false
+    },
+    "image_only__vs__early_fusion": {
+      "diff": -1.31,
+      "ci_low": -5.93,
+      "ci_high": 3.47,
+      "p_value": 0.5976,
+      "significant": false
+    },
+    "image_only__vs__additive_fusion": {
+      "diff": -2.62,
+      "ci_low": -7.47,
+      "ci_high": 2.45,
+      "p_value": 0.3012,
+      "significant": false
+    },
+    "image_only__vs__late_fusion": {
+      "diff": -3.06,
+      "ci_low": -7.58,
+      "ci_high": 1.67,
+      "p_value": 0.2036,
+      "significant": false
+    },
+    "image_only__vs__gated_fusion": {
+      "diff": -1.79,
+      "ci_low": -6.38,
+      "ci_high": 3.0,
+      "p_value": 0.4592,
+      "significant": false
+    },
+    "image_only__vs__tensor_fusion": {
+      "diff": 8.86,
+      "ci_low": 3.13,
+      "ci_high": 14.97,
+      "p_value": 0.0064,
+      "significant": true
+    },
+    "image_only__vs__lowrank_fusion": {
+      "diff": 0.82,
+      "ci_low": -4.87,
+      "ci_high": 6.51,
+      "p_value": 0.7608,
+      "significant": false
+    },
+    "image_only__vs__crossattn_fusion": {
+      "diff": 4.08,
+      "ci_low": -0.74,
+      "ci_high": 9.12,
+      "p_value": 0.102,
+      "significant": false
+    },
+    "early_fusion__vs__additive_fusion": {
+      "diff": -1.3,
+      "ci_low": -5.17,
+      "ci_high": 2.68,
+      "p_value": 0.5128,
+      "significant": false
+    },
+    "early_fusion__vs__late_fusion": {
+      "diff": -1.75,
+      "ci_low": -5.65,
+      "ci_high": 2.13,
+      "p_value": 0.3592,
+      "significant": false
+    },
+    "early_fusion__vs__gated_fusion": {
+      "diff": -0.48,
+      "ci_low": -3.61,
+      "ci_high": 2.7,
+      "p_value": 0.7572,
+      "significant": false
+    },
+    "early_fusion__vs__tensor_fusion": {
+      "diff": 10.17,
+      "ci_low": 4.74,
+      "ci_high": 15.47,
+      "p_value": 0.0008,
+      "significant": true
+    },
+    "early_fusion__vs__lowrank_fusion": {
+      "diff": 2.13,
+      "ci_low": -2.63,
+      "ci_high": 7.18,
+      "p_value": 0.406,
+      "significant": false
+    },
+    "early_fusion__vs__crossattn_fusion": {
+      "diff": 5.39,
+      "ci_low": 0.57,
+      "ci_high": 10.3,
+      "p_value": 0.0268,
+      "significant": true
+    },
+    "additive_fusion__vs__late_fusion": {
+      "diff": -0.45,
+      "ci_low": -3.89,
+      "ci_high": 2.68,
+      "p_value": 0.7996,
+      "significant": false
+    },
+    "additive_fusion__vs__gated_fusion": {
+      "diff": 0.83,
+      "ci_low": -2.49,
+      "ci_high": 4.07,
+      "p_value": 0.6152,
+      "significant": false
+    },
+    "additive_fusion__vs__tensor_fusion": {
+      "diff": 11.48,
+      "ci_low": 6.16,
+      "ci_high": 16.94,
+      "p_value": 0.0,
+      "significant": true
+    },
+    "additive_fusion__vs__lowrank_fusion": {
+      "diff": 3.43,
+      "ci_low": -1.34,
+      "ci_high": 8.2,
+      "p_value": 0.1708,
+      "significant": false
+    },
+    "additive_fusion__vs__crossattn_fusion": {
+      "diff": 6.69,
+      "ci_low": 2.36,
+      "ci_high": 10.97,
+      "p_value": 0.0024,
+      "significant": true
+    },
+    "late_fusion__vs__gated_fusion": {
+      "diff": 1.27,
+      "ci_low": -2.05,
+      "ci_high": 4.7,
+      "p_value": 0.4504,
+      "significant": false
+    },
+    "late_fusion__vs__tensor_fusion": {
+      "diff": 11.93,
+      "ci_low": 6.45,
+      "ci_high": 17.43,
+      "p_value": 0.0,
+      "significant": true
+    },
+    "late_fusion__vs__lowrank_fusion": {
+      "diff": 3.88,
+      "ci_low": -1.07,
+      "ci_high": 8.86,
+      "p_value": 0.122,
+      "significant": false
+    },
+    "late_fusion__vs__crossattn_fusion": {
+      "diff": 7.14,
+      "ci_low": 2.72,
+      "ci_high": 11.59,
+      "p_value": 0.0024,
+      "significant": true
+    },
+    "gated_fusion__vs__tensor_fusion": {
+      "diff": 10.65,
+      "ci_low": 5.41,
+      "ci_high": 15.71,
+      "p_value": 0.0,
+      "significant": true
+    },
+    "gated_fusion__vs__lowrank_fusion": {
+      "diff": 2.61,
+      "ci_low": -2.23,
+      "ci_high": 7.48,
+      "p_value": 0.3016,
+      "significant": false
+    },
+    "gated_fusion__vs__crossattn_fusion": {
+      "diff": 5.87,
+      "ci_low": 1.08,
+      "ci_high": 10.64,
+      "p_value": 0.0188,
+      "significant": true
+    },
+    "tensor_fusion__vs__lowrank_fusion": {
+      "diff": -8.04,
+      "ci_low": -13.93,
+      "ci_high": -2.09,
+      "p_value": 0.0056,
+      "significant": true
+    },
+    "tensor_fusion__vs__crossattn_fusion": {
+      "diff": -4.78,
+      "ci_low": -10.49,
+      "ci_high": 0.79,
+      "p_value": 0.0948,
+      "significant": false
+    },
+    "lowrank_fusion__vs__crossattn_fusion": {
+      "diff": 3.26,
+      "ci_low": -1.76,
+      "ci_high": 8.2,
+      "p_value": 0.2104,
+      "significant": false
+    }
+  }
+}

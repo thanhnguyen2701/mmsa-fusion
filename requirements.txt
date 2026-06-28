@@ -1,0 +1,12 @@
+# Multimodal Sentiment Analysis - Fusion (CMU 11-777 style course project)
+# Da test voi Python 3.14 (CPU-only) + torch 2.11
+torch>=2.2
+transformers>=4.40
+pillow>=10.0
+numpy>=1.26
+scikit-learn>=1.4
+pandas>=2.0
+matplotlib>=3.8
+tqdm>=4.66
+gradio>=4.0
+sentence-transformers>=2.7   # CLIP da ngu cho zero-shot emotion (ho tro tieng Viet)

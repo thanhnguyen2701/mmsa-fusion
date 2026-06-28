@@ -1,0 +1,17 @@
+{
+  // Cấu hình type-checker (Pylance/pyright) cho dự án.
+  // Chế độ "basic": vẫn bắt lỗi thật (biến chưa định nghĩa, sai self/cls, import sai...)
+  // nhưng TẮT các cảnh báo phát sinh từ việc thư viện ML không kèm type stub đầy đủ
+  // (transformers CLIPProcessor có kwargs return_tensors/padding/...; torch
+  // get_*_features bị stub là Optional; sklearn f1_score zero_division=0; model.to("cpu")).
+  // Đây là false-positive của stub bên thứ ba, không phải lỗi code -> tắt để
+  // Problems panel chỉ còn lỗi thật.
+  "include": ["src"],
+  "exclude": ["**/__pycache__", "data", "features", "results"],
+  "typeCheckingMode": "basic",
+  "reportMissingTypeStubs": false,
+  "reportCallIssue": false,
+  "reportArgumentType": false,
+  "reportOptionalMemberAccess": false,
+  "reportOperatorIssue": false
+}
